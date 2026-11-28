@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayNest - Hotel & Homestay</title>
+</head>
+<body>
+
+    <h1>Welcome to StayNest</h1>
+    <h2>Find Your Perfect Stay</h2>
+
+    <p>Discover beautiful hotels and homestays
+    for your next trip.</p>
+
+    <button>Explore Stays</button>
+
+</body>
+</html>
